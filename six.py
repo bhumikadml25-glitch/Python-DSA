@@ -1,0 +1,11 @@
+fruits = {"apple", "banana", "cherry"}
+
+fruits.add("orange")
+print("After adding:", fruits)
+
+fruits.remove("banana")
+print("After remove():", fruits)
+
+fruits.discard("mango")
+print("After discard():", fruits)
+
